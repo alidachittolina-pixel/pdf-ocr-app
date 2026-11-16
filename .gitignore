@@ -1,0 +1,20 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local documents and conversion output
+uploads/
+results/
+outputs/
+
+# System and log files
+.DS_Store
+*.log
